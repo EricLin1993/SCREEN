@@ -113,6 +113,7 @@ S.-J. Kim, K. Koh, M. Lustig, S. Boyd, and D. Gorinevsky, "An interior-point met
 
 - [EDMILT](https://github.com/EricLin1993/EDMILT): high-resolution reconstruction for multidimensional Laplace NMR.
 - [GRIN-Toolbox](https://github.com/EricLin1993/GRIN): a versatile MATLAB toolbox (with GUI) for regularized inversion in NMR and MRI.
+- [SpEMSK](https://github.com/EricLin1993/SpEMSK): self-navigated motion detection and spoke-reordering dynamic reconstruction for musculoskeletal 3D radial MRI (Medical Image Analysis, 2027).
 
 ## License
 
